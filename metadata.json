@@ -1,0 +1,6 @@
+{
+  "name": "HomeFit AI",
+  "description": "Premium 100% offline bodyweight fitness companion featuring custom workout programs, smart coaching, local progress tracking, and diet planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
